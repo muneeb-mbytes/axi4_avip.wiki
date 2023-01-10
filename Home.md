@@ -1,1 +1,1 @@
-Welcome to the axi4_avip wiki!
+Welcome to the axi wiki! Here you can find details about AXI protocol.
