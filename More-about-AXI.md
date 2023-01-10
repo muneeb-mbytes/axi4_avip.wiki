@@ -19,4 +19,3 @@ In AXI 4KB boundary is the restriction of a transfer whose memory access exceeds
 * Wherever the transaction may start but once it reaches it's 4KB boundary then the transaction is not carried forward or else should start again at a new location.
 * Why the 4KB boundary means the main memory that is RAM of a AXI protocol implemented is capable of capturing 4KB pages only for any read or write transaction.  
 * But the page size is not limited anywhere based on the architecture ,manufacturing space, cost and hardware it may be changed but not in AXI protocol.  
-## Invalid cases 
