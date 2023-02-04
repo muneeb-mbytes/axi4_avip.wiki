@@ -6,7 +6,7 @@ Transaction contains transfers. Transaction is the whole burst in which number o
 ## Can write and read happen in the same location at the same clock cycle  
 it might be a bit confusing for compiler to tell so it is left to the implementation. if write and read happens at the same location we cannot predict which happens first but if the write transfer finishes due to less clock cycles then it is not a problem but if happens within same time then we may read a empty data.so it is left upto the implementation of protocol.
 ## How fixed burst used in FIFO    
-* In FIXED type of burst the memory location used to make transaction remains same,herecomes the question if our memory is capable of storing only 32 bit data in each of 32 bit address locations then how can a burst transfer occurs.FIFOs are meant of storing data and retrieving in first in first out manner.in fixed bursts the address remains same that fetches a FIFO peripheral continuously.
+In FIXED type of burst the memory location used to make transaction remains same,herecomes the question if our memory is capable of storing only 32 bit data in each of 32 bit address locations then how can a burst transfer occurs.FIFOs are meant of storing data and retrieving in first in first out manner.in fixed bursts the address remains same that fetches a FIFO peripheral continuously.
 ## why WID is removed in AXI4    
 AXI4 removes support for write data interleaving. In AXI4, all of the write data for a transaction must be provided
 in consecutive transfers on the write data channel in the order in which write address transfers are sent.  
