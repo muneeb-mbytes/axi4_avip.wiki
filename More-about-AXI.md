@@ -9,7 +9,7 @@ it might be a bit confusing for compiler to tell so it is left to the implementa
 * In FIXED type of burst the memory location used to make transaction remains same,herecomes the question if our memory is capable of storing only 32 bit data in each of 32 bit address locations then how can a burst transfer occurs.FIFOs are meant of storing data and retrieving in first in first out manner.in fixed bursts the address remains same that fetches a FIFO peripheral continuously.
 ## why WID is removed in AXI4    
 AXI4 removes support for write data interleaving. In AXI4, all of the write data for a transaction must be provided
-in consecutive transfers on the write data channel.  
+in consecutive transfers on the write data channel in the order in which write address transfers are sent.  
 With write data interleaving, a slave interface can accept interleaved write data with different AWID values. The
 write data interleaving depth is the number of addresses for which a slave can accept interleaved data.
 When accessing a slave that supports write data interleaving, write data from different transactions that use the same
